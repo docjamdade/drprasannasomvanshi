@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const post = getPostBySlug(allBlogPosts, slug);
   if (!post) return {};
-  const coverImage = getBlogCoverImage(post.slug, post.category, allBlogPosts.indexOf(post));
+  const coverImage = getBlogCoverImage(post.slug);
   return {
     title: { absolute: getSearchTitle(post) },
     description: post.excerpt,
@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       type: "article",
       publishedTime: post.publishDate,
       authors: ["Dr. Prasanna Somvanshi"],
-      images: [{ url: coverImage, width: 800, height: 500, alt: post.title }],
+      images: [{ url: coverImage, width: 1200, height: 750, alt: post.title }],
     },
   };
 }
@@ -48,8 +48,7 @@ export default async function BlogPostPage({ params }: Props) {
   const post = getPostBySlug(allBlogPosts, slug);
   if (!post) notFound();
 
-  const postIndex = allBlogPosts.indexOf(post);
-  const coverImage = getBlogCoverImage(post.slug, post.category, postIndex);
+  const coverImage = getBlogCoverImage(post.slug);
 
   const published = getPublishedPosts(allBlogPosts);
   const currentIndex = published.findIndex((p) => p.slug === post.slug);

@@ -48,7 +48,7 @@ export default function BlogPage() {
                 >
                   <div className="relative h-44 w-full overflow-hidden">
                     <Image
-                      src={getBlogCoverImage(post.slug, post.category, i)}
+                      src={getBlogCoverImage(post.slug)}
                       alt={post.title}
                       fill
                       className="object-cover transition-transform duration-300 group-hover:scale-105"

@@ -112,7 +112,8 @@ export default function Footer() {
             &copy; {new Date().getFullYear()} Dr. Prasanna Somvanshi. All rights reserved.
           </p>
           <p className="mt-2 text-center text-xs text-gray-400">
-            This website is for informational purposes only. Please consult the doctor for medical advice.
+            This website is for informational purposes only. Please consult the doctor for medical advice.{" "}
+            <Link href="/photo-credits" className="underline hover:text-white">Photo credits</Link>
           </p>
         </div>
       </div>
