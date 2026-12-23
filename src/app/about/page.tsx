@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import UsaVisit from "@/components/UsaVisit";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { messages } from "@/lib/whatsapp";
 
@@ -117,6 +118,8 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      <UsaVisit />
 
       {/* Hospital Affiliations */}
       <section className="bg-white py-14 sm:py-16">

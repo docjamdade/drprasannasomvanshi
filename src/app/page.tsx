@@ -4,6 +4,7 @@ import Link from "next/link";
 import HeroSection from "@/components/HeroSection";
 import TrustSection from "@/components/TrustSection";
 import ReviewCarousel from "@/components/ReviewCarousel";
+import UsaVisit from "@/components/UsaVisit";
 import ServiceCard from "@/components/ServiceCard";
 import { cosmeticServices, reconstructiveServices } from "@/lib/services";
 
@@ -107,6 +108,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <UsaVisit />
 
       {/* Services Overview */}
       <section className="bg-white py-14 sm:py-16">
