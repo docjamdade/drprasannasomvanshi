@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { hospitals } from "@/lib/hospitals";
-import { buildWhatsAppUrl } from "@/lib/whatsapp";
+import { buildWhatsAppUrl, messages } from "@/lib/whatsapp";
 import BookCTA from "@/components/BookCTA";
 
 export const metadata: Metadata = {
@@ -76,9 +76,9 @@ export default function BookPage() {
                 </div>
 
                 <div className="mt-5 flex flex-wrap gap-3">
-                  <BookCTA href={buildWhatsAppUrl(h.whatsappMessage)} whatsappUrl={buildWhatsAppUrl(h.whatsappMessage)}>
+                  <BookCTA href={buildWhatsAppUrl(messages.location(h.place))} whatsappUrl={buildWhatsAppUrl(messages.location(h.place))}>
                     <a
-                      href={buildWhatsAppUrl(h.whatsappMessage)}
+                      href={buildWhatsAppUrl(messages.location(h.place))}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-2.5 text-sm font-semibold text-white shadow-md hover:bg-primary-dark transition-colors"

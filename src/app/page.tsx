@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import HospitalLink from "@/components/HospitalLink";
+import { hospitals } from "@/lib/hospitals";
 import HeroSection from "@/components/HeroSection";
 import TrustSection from "@/components/TrustSection";
 import ReviewCarousel from "@/components/ReviewCarousel";
@@ -74,8 +76,8 @@ export default function HomePage() {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2">
             <span className="text-xs font-semibold uppercase tracking-wider text-gray-400">Practising at</span>
-            {["NH SRCC", "SevenHills", "Surya Hospital", "HN Reliance", "MRR Thane", "Sushrusha"].map((h) => (
-              <span key={h} className="text-sm font-medium text-text/70">{h}</span>
+            {hospitals.map((h) => (
+              <HospitalLink key={h.slug} hospital={h} className="py-1 text-sm font-medium text-text/70 underline decoration-primary/40 underline-offset-4 hover:text-primary transition-colors">{h.shortName}</HospitalLink>
             ))}
           </div>
         </div>

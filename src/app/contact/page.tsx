@@ -1,23 +1,16 @@
 import type { Metadata } from "next";
 import { buildWhatsAppUrl, messages } from "@/lib/whatsapp";
+import HospitalLink from "@/components/HospitalLink";
+import { hospitals } from "@/lib/hospitals";
 import ContactForm from "@/components/ContactForm";
 import BookCTA from "@/components/BookCTA";
 
 export const metadata: Metadata = {
-  title: "Contact Dr. Prasanna Somvanshi | Plastic Surgeon Mumbai",
+  title: { absolute: "Contact Dr. Prasanna Somvanshi | Plastic Surgeon" },
   description:
     "Get in touch with Dr. Prasanna Somvanshi for consultations, appointments, or queries. Call +91 98196 91487 or WhatsApp. Practising at NH SRCC, SevenHills, Surya, HN Reliance, MRR & Sushrusha Hospital.",
   alternates: { canonical: "https://drprasannasomvanshi.com/contact" },
 };
-
-const locations = [
-  { name: "NH SRCC Children's Hospital", address: "Haji Ali Park, Mahalakshmi, Mumbai 400034", q: "NH+SRCC+Children's+Hospital+Mumbai" },
-  { name: "SevenHills Hospital", address: "Marol Maroshi Rd, Andheri East, Mumbai 400059", q: "SevenHills+Hospital+Andheri+East+Mumbai" },
-  { name: "Surya Hospital", address: "Swami Vivekanand Rd, Santacruz West, Mumbai 400054", q: "Surya+Hospital+Santacruz+West+Mumbai" },
-  { name: "H.N. Reliance Foundation Hospital", address: "Girgaon, Mumbai", q: "HN+Reliance+Foundation+Hospital+Girgaon+Mumbai" },
-  { name: "MRR Hospital", address: "Pokhran Rd, Thane West, Thane 400606", q: "MRR+Hospital+Thane+West" },
-  { name: "Sushrusha Hospital", address: "Shivaji Park, Dadar West, Mumbai 400028", q: "Sushrusha+Hospital+Dadar+West+Mumbai" },
-];
 
 export default function ContactPage() {
   return (
@@ -128,23 +121,29 @@ export default function ContactPage() {
                   Our <span className="text-primary">Locations</span>
                 </h3>
                 <div className="mt-3 space-y-3">
-                  {locations.map((loc) => (
-                    <a
-                      key={loc.name}
-                      href={`https://www.google.com/maps/search/?api=1&query=${loc.q}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-start gap-3 rounded-xl border border-cream-dark bg-cream/50 p-3 hover:border-primary/30 hover:shadow-sm transition-all"
-                    >
+                  {hospitals.map((h) => (
+                    <div key={h.slug} className="flex items-center gap-3 rounded-xl border border-cream-dark bg-cream/50 p-3 hover:border-primary/30 hover:shadow-sm transition-all">
+                      <HospitalLink hospital={h} className="flex flex-1 items-start gap-3">
                       <svg className="mt-0.5 h-5 w-5 flex-shrink-0 text-primary" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
                         <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0z" />
                       </svg>
-                      <div>
-                        <p className="text-sm font-semibold text-text">{loc.name}</p>
-                        <p className="text-xs text-gray-500">{loc.address}</p>
-                      </div>
-                    </a>
+                      <span>
+                        <span className="block text-sm font-semibold text-text">{h.name}</span>
+                        <span className="block text-xs text-gray-500">{h.address}</span>
+                        <span className="mt-1 block text-xs font-semibold text-primary">Request a consultation on WhatsApp</span>
+                      </span>
+                      </HospitalLink>
+                      <a
+                        href={`https://www.google.com/maps/search/?api=1&query=${h.mapQuery}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Directions to ${h.name}`}
+                        className="flex-shrink-0 rounded-full border border-cream-dark bg-white px-3 py-2 text-xs font-medium text-text hover:border-primary hover:text-primary transition-colors"
+                      >
+                        Directions
+                      </a>
+                    </div>
                   ))}
                 </div>
                 <div className="mt-4 rounded-2xl overflow-hidden border border-cream-dark">

@@ -1,4 +1,6 @@
 import Link from "next/link";
+import HospitalLink from "@/components/HospitalLink";
+import { hospitals } from "@/lib/hospitals";
 import { buildWhatsAppUrl, messages } from "@/lib/whatsapp";
 
 const quickLinks = [
@@ -99,8 +101,8 @@ export default function Footer() {
             Practising At
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-            {["NH SRCC", "SevenHills", "Surya Hospital", "HN Reliance", "MRR Thane", "Sushrusha"].map((h) => (
-              <span key={h} className="text-sm text-gray-300 font-medium">{h}</span>
+            {hospitals.map((h) => (
+              <HospitalLink key={h.slug} hospital={h} className="py-1 text-sm text-gray-300 font-medium underline decoration-gray-500 underline-offset-4 hover:text-white transition-colors">{h.shortName}</HospitalLink>
             ))}
           </div>
         </div>

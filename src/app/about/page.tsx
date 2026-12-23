@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import HospitalLink from "@/components/HospitalLink";
+import { hospitals } from "@/lib/hospitals";
 import UsaVisit from "@/components/UsaVisit";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { messages } from "@/lib/whatsapp";
@@ -17,15 +19,6 @@ const timeline = [
   { year: "", title: "DNB (General Surgery)", institution: "SNDH, Aurangabad" },
   { year: "", title: "MCh (Plastic & Reconstructive Surgery)", institution: "Grant Medical College & Sir JJ Group of Hospitals, Mumbai" },
   { year: "", title: "Comprehensive Cleft Fellowship (Smile Train India)", institution: "Lucknow" },
-];
-
-const hospitals = [
-  { name: "NH SRCC Children's Hospital", location: "Haji Ali Park, Mahalakshmi, Mumbai 400034" },
-  { name: "SevenHills Hospital", location: "Marol Maroshi Road, Andheri East, Mumbai 400059" },
-  { name: "Surya Hospital", location: "Mangal Ashirwad, 101-102, Swami Vivekanand Rd, Santacruz West, Mumbai 400054" },
-  { name: "H.N. Reliance Foundation Hospital", location: "Girgaon, Mumbai" },
-  { name: "MRR Hospital", location: "1st, Pokhran Rd, Shastri Nagar, Vartak Nagar, Thane West, Thane 400606" },
-  { name: "Sushrusha Hospital", location: "Shivaji Park, Dadar West, Mumbai 400028" },
 ];
 
 export default function AboutPage() {
@@ -129,10 +122,11 @@ export default function AboutPage() {
           </h2>
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {hospitals.map((h) => (
-              <div key={h.name} className="rounded-2xl border border-cream-dark bg-cream/50 p-5 text-left">
+              <HospitalLink key={h.slug} hospital={h} className="rounded-2xl border border-cream-dark bg-cream/50 p-5 text-left hover:border-primary/40 hover:shadow-sm transition-all">
                 <p className="font-bold text-text">{h.name}</p>
-                <p className="mt-1 text-sm text-gray-500">{h.location}</p>
-              </div>
+                <p className="mt-1 text-sm text-gray-500">{h.address}</p>
+                <p className="mt-2 text-sm font-semibold text-primary">Request a consultation</p>
+              </HospitalLink>
             ))}
           </div>
         </div>
