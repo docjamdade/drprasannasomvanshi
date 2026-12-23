@@ -6,6 +6,7 @@ import TrustSection from "@/components/TrustSection";
 import ReviewCarousel from "@/components/ReviewCarousel";
 import UsaVisit from "@/components/UsaVisit";
 import ServiceCard from "@/components/ServiceCard";
+import { serviceHref } from "@/lib/procedures";
 import { cosmeticServices, reconstructiveServices } from "@/lib/services";
 
 export const metadata: Metadata = {
@@ -16,20 +17,20 @@ export const metadata: Metadata = {
 };
 
 const conditions = [
-  { label: "Cleft lip in newborn", href: "/services#cleft-lip-repair" },
-  { label: "Cleft palate in baby", href: "/services#cleft-palate-repair" },
-  { label: "Burn scars & contractures", href: "/services#burn-scar-treatment" },
-  { label: "Facial trauma / accident injury", href: "/services#trauma-repair" },
-  { label: "Non-healing wounds", href: "/services#complex-wound-management" },
-  { label: "Diabetic foot ulcer", href: "/services#diabetic-foot" },
-  { label: "Cancer reconstruction", href: "/services#onco-reconstruction" },
-  { label: "Hand injury / deformity", href: "/services#hand-surgery" },
-  { label: "Speech problems (VPI)", href: "/services#vpi-surgery" },
-  { label: "Skull / facial deformity", href: "/services#craniofacial-surgery" },
-  { label: "Stubborn body fat", href: "/services#liposuction" },
-  { label: "Nose reshaping", href: "/services#rhinoplasty" },
-  { label: "Loose tummy skin", href: "/services#tummy-tuck" },
-  { label: "Breast size concerns", href: "/services#breast-surgery" },
+  { label: "Cleft lip in newborn", href: serviceHref("cleft-lip-repair") },
+  { label: "Cleft palate in baby", href: serviceHref("cleft-palate-repair") },
+  { label: "Burn scars & contractures", href: serviceHref("burn-scar-treatment") },
+  { label: "Facial trauma / accident injury", href: serviceHref("trauma-repair") },
+  { label: "Non-healing wounds", href: serviceHref("complex-wound-management") },
+  { label: "Diabetic foot ulcer", href: serviceHref("diabetic-foot") },
+  { label: "Cancer reconstruction", href: serviceHref("onco-reconstruction") },
+  { label: "Hand injury / deformity", href: serviceHref("hand-surgery") },
+  { label: "Speech problems (VPI)", href: serviceHref("vpi-surgery") },
+  { label: "Skull / facial deformity", href: serviceHref("craniofacial-surgery") },
+  { label: "Stubborn body fat", href: serviceHref("liposuction") },
+  { label: "Nose reshaping", href: serviceHref("rhinoplasty") },
+  { label: "Loose tummy skin", href: serviceHref("tummy-tuck") },
+  { label: "Breast size concerns", href: serviceHref("breast-surgery") },
 ];
 
 const faqs = [
@@ -129,7 +130,7 @@ export default function HomePage() {
             </h3>
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {cosmeticServices.map((s) => (
-                <Link key={s.slug} href={`/services#${s.slug}`}>
+                <Link key={s.slug} href={serviceHref(s.slug)}>
                   <ServiceCard service={s} />
                 </Link>
               ))}
@@ -142,7 +143,7 @@ export default function HomePage() {
             </h3>
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {reconstructiveServices.map((s) => (
-                <Link key={s.slug} href={`/services#${s.slug}`}>
+                <Link key={s.slug} href={serviceHref(s.slug)}>
                   <ServiceCard service={s} />
                 </Link>
               ))}

@@ -149,7 +149,7 @@ export const blogPosts1: BlogPost[] = [
     category: "cosmetic",
     content: `<h2>What Is Rhinoplasty?</h2>
 <p><strong>Rhinoplasty</strong>, commonly known as a nose job, is one of the most frequently performed plastic surgery procedures worldwide. It involves reshaping the nose to improve its appearance, correct structural defects, or restore breathing function. In Mumbai, rhinoplasty is among the most sought-after cosmetic procedures, with patients seeking refined nasal contours that complement their facial features.</p>
-<p><strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon with an MCh from JJ Hospital, Mumbai, has extensive experience performing rhinoplasty procedures at leading hospitals including NH SRCC, SevenHills Hospital, Surya Hospital, HN Reliance Foundation Hospital, MRR Hospital, and Sushrusha Hospital.</p>
+<p><strong>Dr. Prasanna Somvanshi</strong>, a plastic surgeon with an MCh from JJ Hospital, Mumbai, has extensive experience performing rhinoplasty procedures at leading hospitals including NH SRCC, SevenHills Hospital, Surya Hospital, HN Reliance Foundation Hospital, MRR Hospital, and Sushrusha Hospital.</p>
 
 <h2>Types of Rhinoplasty</h2>
 <p>Rhinoplasty can be broadly categorised into several types based on the technique and goal:</p>
@@ -189,7 +189,7 @@ export const blogPosts1: BlogPost[] = [
 </ul>
 
 <h3>Rhinoplasty Costs in Mumbai</h3>
-<p>The cost of rhinoplasty in Mumbai varies depending on the complexity of the procedure, the technique used, hospital charges, and anaesthesia fees. A basic rhinoplasty may range from INR 80,000 to INR 2,50,000 or more for complex revision cases. During your consultation, Dr. Prasanna Somvanshi's team will provide a detailed cost estimate tailored to your specific needs.</p>
+<p>The cost of rhinoplasty in Mumbai varies depending on the complexity of the procedure, the technique used, hospital charges, and anaesthesia fees. During your consultation, Dr. Prasanna Somvanshi's team will provide a detailed cost estimate tailored to your specific needs.</p>
 
 <h3>Why Choose Dr. Prasanna Somvanshi for Rhinoplasty in Mumbai?</h3>
 <p>Dr. Somvanshi combines his rigorous surgical training from JJ Hospital with a keen aesthetic sensibility to deliver rhinoplasty results that are both natural and harmonious. His practice across multiple accredited hospitals in Mumbai ensures that every patient receives care in a safe, well-equipped environment.</p>
@@ -213,7 +213,7 @@ export const blogPosts1: BlogPost[] = [
     category: "cosmetic",
     content: `<h2>What Is Liposuction?</h2>
 <p><strong>Liposuction</strong> is a surgical procedure designed to remove stubborn fat deposits from specific areas of the body that do not respond to diet and exercise. It is one of the most commonly performed cosmetic procedures globally and is increasingly popular in Mumbai among both men and women seeking improved body contours.</p>
-<p>It is important to understand that liposuction is <strong>not a weight-loss procedure</strong>. Rather, it is a body contouring tool that targets localised fat pockets. <strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon in Mumbai, performs liposuction at accredited hospitals including SevenHills Hospital, HN Reliance Foundation Hospital, Sushrusha Hospital, NH SRCC, MRR Hospital, and Surya Hospital, ensuring the highest standards of patient safety.</p>
+<p>It is important to understand that liposuction is <strong>not a weight-loss procedure</strong>. Rather, it is a body contouring tool that targets localised fat pockets. <strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon in Mumbai, performs liposuction at accredited hospitals including SevenHills Hospital, HN Reliance Foundation Hospital, Sushrusha Hospital, NH SRCC, MRR Hospital, and Surya Hospital, ensuring the highest standards of patient safety.</p>
 
 <h2>How Does Liposuction Work?</h2>
 <p>During liposuction, the surgeon inserts a thin tube called a <strong>cannula</strong> through small incisions in the skin. The cannula is connected to a vacuum device that suctions out fat cells. Before the fat is removed, a <strong>tumescent solution</strong> (a mixture of saline, local anaesthetic, and adrenaline) is injected into the treatment area. This solution helps reduce bleeding, provides pain relief, and makes fat removal smoother.</p>
@@ -284,7 +284,7 @@ export const blogPosts1: BlogPost[] = [
     category: "reconstructive",
     content: `<h2>What Is Cleft Lip and Palate?</h2>
 <p>A <strong>cleft lip</strong> is an opening or split in the upper lip that occurs when the facial structures do not fuse completely during early pregnancy. A <strong>cleft palate</strong> is a similar opening in the roof of the mouth. These conditions can occur together (cleft lip and palate) or independently. Cleft lip and palate is one of the most common congenital birth defects, affecting approximately 1 in 700 births worldwide.</p>
-<p>For parents receiving this diagnosis, it is natural to feel concerned. However, with modern surgical techniques and comprehensive care, children born with cleft conditions can achieve excellent functional and aesthetic outcomes. <strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon in Mumbai with specialised training in cleft and craniofacial surgery, provides expert care for children with cleft conditions at <strong>NH SRCC Children's Hospital</strong> and other leading hospitals.</p>
+<p>For parents receiving this diagnosis, it is natural to feel concerned. However, with modern surgical techniques and comprehensive care, children born with cleft conditions can achieve excellent functional and aesthetic outcomes. <strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon in Mumbai with specialised training in cleft and craniofacial surgery, provides expert care for children with cleft conditions at <strong>NH SRCC Children's Hospital</strong> and other leading hospitals.</p>
 
 <h2>What Causes Cleft Lip and Palate?</h2>
 <p>The exact cause of cleft lip and palate is often multifactorial, involving a combination of genetic and environmental factors:</p>
@@ -343,7 +343,7 @@ export const blogPosts1: BlogPost[] = [
     category: "reconstructive",
     content: `<h2>Understanding Burns and Their Impact</h2>
 <p>Burns are among the most devastating injuries a person can experience. Beyond the immediate pain and physical damage, burns can lead to long-term scarring, contractures, and functional limitations that significantly affect quality of life. In India, burns remain a major public health concern, with thousands of patients requiring specialised treatment each year.</p>
-<p><strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon in Mumbai, has extensive experience in both acute burn management and delayed burn reconstruction. His training at the prestigious JJ Hospital exposed him to one of the highest volumes of burn cases in the country, equipping him with the skills needed to manage even the most complex burn injuries.</p>
+<p><strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon in Mumbai, has extensive experience in both acute burn management and delayed burn reconstruction. His training at the prestigious JJ Hospital exposed him to one of the highest volumes of burn cases in the country, equipping him with the skills needed to manage even the most complex burn injuries.</p>
 
 <h2>Types of Burns</h2>
 <p>Burns are classified by their depth and severity:</p>
@@ -408,7 +408,7 @@ export const blogPosts1: BlogPost[] = [
     category: "cosmetic",
     content: `<h2>What Is Gynecomastia?</h2>
 <p><strong>Gynecomastia</strong> is a condition characterised by the enlargement of breast tissue in males. It can affect one or both breasts, sometimes unevenly. While gynecomastia is not a serious medical condition, it can cause significant emotional distress, self-consciousness, and social anxiety, particularly in young men and adolescents.</p>
-<p>Gynecomastia is more common than many people realise, affecting an estimated <strong>40-60% of men</strong> at some point in their lives. In Mumbai, <strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon, provides expert gynecomastia treatment using modern surgical techniques to help men achieve a flatter, more masculine chest contour.</p>
+<p>Gynecomastia is more common than many people realise, affecting an estimated <strong>40-60% of men</strong> at some point in their lives. In Mumbai, <strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon, provides expert gynecomastia treatment using modern surgical techniques to help men achieve a flatter, more masculine chest contour.</p>
 
 <h2>What Causes Gynecomastia?</h2>
 <p>Gynecomastia results from an imbalance between oestrogen and testosterone. Several factors can contribute:</p>
@@ -473,7 +473,7 @@ export const blogPosts1: BlogPost[] = [
     category: "cosmetic",
     content: `<h2>What Is a Tummy Tuck (Abdominoplasty)?</h2>
 <p>A <strong>tummy tuck</strong>, medically known as <strong>abdominoplasty</strong>, is a surgical procedure that removes excess skin and fat from the abdomen while tightening the underlying abdominal muscles. It is one of the most effective procedures for achieving a flatter, firmer, and more toned midsection, particularly for individuals who have experienced significant weight loss, pregnancy, or age-related changes.</p>
-<p>In Mumbai, abdominoplasty is increasingly sought after by men and women who struggle with a protruding abdomen despite maintaining a healthy lifestyle. <strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon with an MCh from JJ Hospital, performs abdominoplasty at accredited hospitals across Mumbai, including SevenHills Hospital, HN Reliance Foundation Hospital, NH SRCC, Sushrusha Hospital, MRR Hospital, and Surya Hospital.</p>
+<p>In Mumbai, abdominoplasty is increasingly sought after by men and women who struggle with a protruding abdomen despite maintaining a healthy lifestyle. <strong>Dr. Prasanna Somvanshi</strong>, a plastic surgeon with an MCh from JJ Hospital, performs abdominoplasty at accredited hospitals across Mumbai, including SevenHills Hospital, HN Reliance Foundation Hospital, NH SRCC, Sushrusha Hospital, MRR Hospital, and Surya Hospital.</p>
 
 <h2>Full Tummy Tuck vs Mini Tummy Tuck</h2>
 <h3>Full Abdominoplasty</h3>
@@ -542,7 +542,7 @@ export const blogPosts1: BlogPost[] = [
     category: "reconstructive",
     content: `<h2>The Role of a Plastic Surgeon in Hand Surgery</h2>
 <p>The hand is one of the most complex and functionally important parts of the human body, containing 27 bones, numerous joints, tendons, nerves, blood vessels, and intricate soft tissue structures. When the hand is injured or affected by disease, specialised surgical expertise is needed to restore function and appearance. <strong>Plastic surgeons</strong> are uniquely trained to perform hand surgery because their training encompasses microsurgery, nerve repair, tendon surgery, soft tissue reconstruction, and management of complex wounds.</p>
-<p><strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon in Mumbai, has extensive experience in hand surgery, having trained at the renowned JJ Hospital where high-volume trauma and hand surgery cases are routinely managed. He provides hand surgery services at SevenHills Hospital, HN Reliance Foundation Hospital, NH SRCC, MRR Hospital, Surya Hospital, and Sushrusha Hospital in Mumbai.</p>
+<p><strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon in Mumbai, has extensive experience in hand surgery, having trained at the renowned JJ Hospital where high-volume trauma and hand surgery cases are routinely managed. He provides hand surgery services at SevenHills Hospital, HN Reliance Foundation Hospital, NH SRCC, MRR Hospital, Surya Hospital, and Sushrusha Hospital in Mumbai.</p>
 
 <h2>Common Hand Conditions Treated by Plastic Surgeons</h2>
 <h3>Traumatic Hand Injuries</h3>
@@ -563,7 +563,7 @@ export const blogPosts1: BlogPost[] = [
 <li><strong>Nerve grafting</strong> &ndash; When a gap exists between nerve ends, a nerve graft (typically from the patient's own body) is used to bridge the defect.</li>
 <li><strong>Nerve transfers</strong> &ndash; In complex cases, a functioning nerve is redirected to restore critical functions.</li>
 </ul>
-<p>Nerve recovery is a gradual process that can take months, and microsurgical precision during the initial repair is the most important factor determining the final outcome.</p>
+<p>Nerve recovery is a gradual process that can take months, and careful repair is only one of the factors that decide the result. In a review of finger nerve injuries in adults, repair gave better fine touch than no repair, but fewer than one in four repaired nerves returned to normal [2].</p>
 
 <h3>Tendon Repair</h3>
 <p>Tendons connect muscles to bones and are essential for hand movement. Tendon injuries can be classified as:</p>
@@ -571,7 +571,7 @@ export const blogPosts1: BlogPost[] = [
 <li><strong>Flexor tendon injuries</strong> &ndash; Affect the ability to bend the fingers. These are particularly challenging to repair and require meticulous surgical technique and structured post-operative rehabilitation.</li>
 <li><strong>Extensor tendon injuries</strong> &ndash; Affect the ability to straighten the fingers. Conditions like mallet finger and boutonniere deformity fall into this category.</li>
 </ul>
-<p>Post-operative hand therapy is a crucial component of tendon repair recovery. Dr. Somvanshi works closely with hand therapists to ensure patients regain maximum function.</p>
+<p>Hand therapy after surgery is a standard part of recovery, although research has not shown that one exercise programme is clearly best [1]. Dr. Somvanshi works closely with hand therapists to ensure patients regain maximum function.</p>
 
 <h3>Congenital Hand Deformities</h3>
 <p>Some children are born with hand abnormalities that require surgical correction. Common congenital hand conditions include:</p>
@@ -581,13 +581,13 @@ export const blogPosts1: BlogPost[] = [
 <li><strong>Constriction band syndrome</strong> &ndash; Bands of tissue that wrap around fingers or limbs, potentially restricting blood flow.</li>
 <li><strong>Radial or ulnar club hand</strong> &ndash; Absence or underdevelopment of forearm bones affecting hand position and function.</li>
 </ul>
-<p>Early surgical intervention, often within the first 1-2 years of life, can significantly improve hand function and allow normal development. Dr. Prasanna Somvanshi's paediatric surgical experience, particularly at NH SRCC Children's Hospital, makes him well-equipped to handle these delicate cases.</p>
+<p>The timing of surgery depends on the condition and, for joined fingers, on which fingers are involved [4]. Results are usually good when only skin is joined, and less predictable when bones are joined too [4]. Dr. Prasanna Somvanshi's paediatric surgical experience, particularly at NH SRCC Children's Hospital, makes him well-equipped to handle these delicate cases.</p>
 
 <h3>Other Hand Conditions</h3>
 <p>Plastic surgeons also treat chronic conditions such as:</p>
 <ul>
 <li><strong>Dupuytren's contracture</strong> &ndash; Thickening of tissue beneath the palm causing finger contracture</li>
-<li><strong>Carpal tunnel syndrome</strong> &ndash; Compression of the median nerve at the wrist</li>
+<li><strong>Carpal tunnel syndrome</strong> &ndash; Compression of the median nerve at the wrist. Splints or an injection are often tried first, and surgery is an option for severe or lasting symptoms [3]</li>
 <li><strong>Trigger finger</strong> &ndash; A tendon disorder causing the finger to lock in a bent position</li>
 <li><strong>Ganglion cysts</strong> &ndash; Fluid-filled lumps near joints or tendons</li>
 </ul>
@@ -614,7 +614,7 @@ export const blogPosts1: BlogPost[] = [
     category: "cosmetic",
     content: `<h2>Understanding Breast Surgery</h2>
 <p>Breast surgery encompasses a range of procedures designed to alter the size, shape, or appearance of the breasts. Whether a woman seeks enhancement, relief from physical discomfort, or restoration after cancer treatment, breast surgery can be life-changing. The three primary types of breast surgery are <strong>breast augmentation</strong>, <strong>breast reduction</strong>, and <strong>breast reconstruction</strong>.</p>
-<p><strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon in Mumbai, offers all three types of breast surgery at leading hospitals including SevenHills Hospital, HN Reliance Foundation Hospital, NH SRCC, MRR Hospital, Surya Hospital, and Sushrusha Hospital. His comprehensive training ensures that patients receive safe, personalised care tailored to their individual needs.</p>
+<p><strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon in Mumbai, offers all three types of breast surgery at leading hospitals including SevenHills Hospital, HN Reliance Foundation Hospital, NH SRCC, MRR Hospital, Surya Hospital, and Sushrusha Hospital. His comprehensive training ensures that patients receive safe, personalised care tailored to their individual needs.</p>
 
 <h2>Breast Augmentation</h2>
 <p>Breast augmentation is a cosmetic procedure to increase the size and improve the shape of the breasts. It is one of the most commonly performed cosmetic surgeries worldwide.</p>
@@ -689,7 +689,7 @@ export const blogPosts1: BlogPost[] = [
     category: "reconstructive",
     content: `<h2>What Is Craniofacial Surgery?</h2>
 <p><strong>Craniofacial surgery</strong> is a highly specialised branch of plastic surgery focused on correcting congenital and acquired deformities of the skull, face, and jaw. These conditions can affect a child's appearance, brain development, vision, breathing, and ability to eat and speak. Craniofacial surgery requires a unique combination of technical expertise, anatomical knowledge, and a deep understanding of growth and development in children.</p>
-<p><strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon in Mumbai, has dedicated a significant portion of his practice to craniofacial surgery, particularly in the paediatric population. His training at JJ Hospital and experience at <strong>NH SRCC Children's Hospital</strong> &ndash; one of India's leading paediatric centres &ndash; has provided him with the skills to manage complex craniofacial conditions.</p>
+<p><strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon in Mumbai, has dedicated a significant portion of his practice to craniofacial surgery, particularly in the paediatric population. His training at JJ Hospital and experience at <strong>NH SRCC Children's Hospital</strong> &ndash; one of India's leading paediatric centres &ndash; has provided him with the skills to manage complex craniofacial conditions.</p>
 
 <h2>Craniosynostosis</h2>
 <p><strong>Craniosynostosis</strong> is a condition in which one or more of the fibrous sutures in an infant's skull fuse prematurely, restricting normal skull growth. This can lead to an abnormal head shape and, in severe cases, increased pressure on the developing brain.</p>
@@ -762,7 +762,7 @@ export const blogPosts1: BlogPost[] = [
     category: "reconstructive",
     content: `<h2>The Growing Challenge of Diabetic Foot Complications</h2>
 <p>India is often called the diabetes capital of the world, with over 100 million people living with diabetes. One of the most serious and debilitating complications of diabetes is <strong>diabetic foot disease</strong>. Approximately 15-25% of people with diabetes will develop a foot ulcer during their lifetime, and without proper treatment, these wounds can lead to infections, gangrene, and ultimately amputation.</p>
-<p><strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon in Mumbai, plays a critical role in the management of diabetic foot complications. As a plastic surgeon specialising in wound care and reconstruction, Dr. Somvanshi offers advanced treatment options that can save limbs and restore function for patients with complex diabetic foot wounds.</p>
+<p><strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon in Mumbai, plays a critical role in the management of diabetic foot complications. As a plastic surgeon specialising in wound care and reconstruction, Dr. Somvanshi offers advanced treatment options that can save limbs and restore function for patients with complex diabetic foot wounds.</p>
 
 <h2>Understanding Diabetic Foot Complications</h2>
 <p>Diabetes causes damage through several mechanisms that make the feet particularly vulnerable:</p>
@@ -844,7 +844,7 @@ export const blogPosts1: BlogPost[] = [
     category: "reconstructive",
     content: `<h2>What Are Complex Wounds?</h2>
 <p>A <strong>complex wound</strong> is any wound that fails to heal through the normal healing process within an expected timeframe. These wounds may be chronic (present for more than 4-6 weeks), infected, associated with underlying medical conditions, or involve exposure of critical structures such as bone, tendon, or joints. Complex wounds represent a significant healthcare challenge, requiring specialised expertise to manage effectively.</p>
-<p><strong>Dr. Prasanna Somvanshi</strong>, a board-certified plastic surgeon in Mumbai, brings advanced wound management skills that are a core part of plastic surgery training. His experience at JJ Hospital, one of India's busiest trauma centres, provided extensive exposure to complex and challenging wounds. He currently provides wound care services at SevenHills Hospital, HN Reliance Foundation Hospital, NH SRCC, MRR Hospital, Surya Hospital, and Sushrusha Hospital in Mumbai.</p>
+<p><strong>Dr. Prasanna Somvanshi</strong>, an MCh-qualified plastic surgeon in Mumbai, brings advanced wound management skills that are a core part of plastic surgery training. His experience at JJ Hospital, one of India's busiest trauma centres, provided extensive exposure to complex and challenging wounds. He currently provides wound care services at SevenHills Hospital, HN Reliance Foundation Hospital, NH SRCC, MRR Hospital, Surya Hospital, and Sushrusha Hospital in Mumbai.</p>
 
 <h2>Types of Complex Wounds</h2>
 <p>Complex wounds can arise from various causes:</p>

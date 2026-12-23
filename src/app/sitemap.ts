@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { allBlogPosts } from "@/lib/blog-posts";
 import { getPublishedPosts } from "@/lib/blog-types";
+import { procedures } from "@/lib/procedures";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://drprasannasomvanshi.com";
@@ -23,5 +24,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticPages, ...blogPages];
+  const procedurePages: MetadataRoute.Sitemap = procedures.map((p) => ({
+    url: `${baseUrl}/services/${p.slug}`,
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority: 0.9,
+  }));
+
+  return [...staticPages, ...procedurePages, ...blogPages];
 }

@@ -62,9 +62,9 @@ export const metadata: Metadata = {
     siteName: "Dr. Prasanna Somvanshi",
     images: [
       {
-        url: "/images/doctor.png",
-        width: 512,
-        height: 512,
+        url: "/images/doctor.jpg",
+        width: 1000,
+        height: 1142,
         alt: "Dr. Prasanna Somvanshi — Plastic Surgeon Mumbai",
       },
     ],
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     title: "Dr. Prasanna Somvanshi | Plastic Surgeon Mumbai",
     description:
       "Expert plastic & reconstructive surgery in Mumbai. Rhinoplasty, cleft repair, burn reconstruction & more at top Mumbai hospitals.",
-    images: ["/images/doctor.png"],
+    images: ["/images/doctor.jpg"],
   },
   robots: {
     index: true,
@@ -96,7 +96,7 @@ const jsonLd = {
   "@type": "Physician",
   name: "Dr. Prasanna Somvanshi",
   url: BASE_URL,
-  image: `${BASE_URL}/images/doctor.png`,
+  image: `${BASE_URL}/images/doctor.jpg`,
   telephone: "+919819691487",
   email: "prasannasomvanshi@gmail.com",
   description:

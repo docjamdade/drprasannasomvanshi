@@ -8,7 +8,7 @@ import { getBlogCoverImage } from "@/lib/blog-images";
 export const revalidate = 86400;
 
 export const metadata: Metadata = {
-  title: "Blog | Plastic Surgery Articles & Patient Education",
+  title: { absolute: "Plastic Surgery Blog | Dr. Prasanna Somvanshi" },
   description:
     "Read expert articles on plastic and reconstructive surgery by Dr. Prasanna Somvanshi — rhinoplasty, cleft repair, burn treatment, liposuction, and more. Mumbai's trusted plastic surgeon.",
   alternates: { canonical: "https://drprasannasomvanshi.com/blog" },

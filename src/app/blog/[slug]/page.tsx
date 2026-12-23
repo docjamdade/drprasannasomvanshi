@@ -4,6 +4,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { allBlogPosts } from "@/lib/blog-posts";
 import { getPostBySlug, getPublishedPosts } from "@/lib/blog-types";
+import References from "@/components/References";
+import { blogReferences, getBlogLinks, getSearchTitle } from "@/lib/blog-links";
 import { getBlogCoverImage } from "@/lib/blog-images";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { messages } from "@/lib/whatsapp";
@@ -24,7 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {};
   const coverImage = getBlogCoverImage(post.slug, post.category, allBlogPosts.indexOf(post));
   return {
-    title: post.title,
+    title: { absolute: getSearchTitle(post) },
     description: post.excerpt,
     keywords: post.keywords,
     alternates: {
@@ -53,6 +55,9 @@ export default async function BlogPostPage({ params }: Props) {
   const currentIndex = published.findIndex((p) => p.slug === post.slug);
   const prevPost = currentIndex < published.length - 1 ? published[currentIndex + 1] : null;
   const nextPost = currentIndex > 0 ? published[currentIndex - 1] : null;
+
+  const { treatment, related } = getBlogLinks(post.slug, published);
+  const references = blogReferences[post.slug] ?? [];
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -155,6 +160,39 @@ export default async function BlogPostPage({ params }: Props) {
               prose-a:text-primary hover:prose-a:text-primary-dark"
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
+
+          <References items={references} />
+
+          {/* Author */}
+          <aside className="mt-12 rounded-2xl border border-cream-dark bg-white p-6">
+            <p className="font-bold text-text">Dr. Prasanna Somvanshi</p>
+            <p className="mt-1 text-sm text-gray-600">
+              MBBS, DNB (General Surgery), MCh (Plastic &amp; Reconstructive Surgery). Plastic surgeon in
+              Mumbai and Life Member of the Association of Plastic Surgeons of India.
+            </p>
+            <Link href="/about" className="mt-2 inline-block text-sm font-semibold text-primary underline">
+              About Dr. Somvanshi
+            </Link>
+          </aside>
+
+          {/* Treatment page and related posts */}
+          <section className="mt-12">
+            <h2 className="text-2xl font-bold text-text font-[family-name:var(--font-heading)]">Related reading</h2>
+            <ul className="mt-4 space-y-3">
+              <li>
+                <Link href={treatment.href} className="block rounded-xl border border-primary/40 bg-primary/5 p-4 text-sm font-semibold text-text hover:border-primary transition-colors">
+                  Treatment: {treatment.label}
+                </Link>
+              </li>
+              {related.map((p) => (
+                <li key={p.slug}>
+                  <Link href={`/blog/${p.slug}`} className="block rounded-xl border border-cream-dark bg-white p-4 text-sm font-semibold text-text hover:border-primary/40 transition-colors">
+                    {p.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
 
           {/* CTA */}
           <div className="mt-12 rounded-2xl bg-gradient-to-br from-primary/5 to-secondary/5 border border-cream-dark p-8 text-center">

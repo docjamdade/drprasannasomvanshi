@@ -4,7 +4,7 @@ import { buildWhatsAppUrl } from "@/lib/whatsapp";
 import BookCTA from "@/components/BookCTA";
 
 export const metadata: Metadata = {
-  title: "Book Appointment | Multiple Mumbai Hospitals",
+  title: { absolute: "Book an Appointment | Dr. Prasanna Somvanshi" },
   description:
     "Book an appointment with Dr. Prasanna Somvanshi at NH SRCC, SevenHills, Surya, H.N. Reliance, MRR or Sushrusha Hospital. Choose your preferred location in Mumbai or Thane.",
   alternates: { canonical: "https://drprasannasomvanshi.com/book" },

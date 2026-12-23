@@ -6,7 +6,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import { messages } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
-  title: "About Dr. Prasanna Somvanshi | MCh Plastic Surgery, JJ Hospital Mumbai",
+  title: { absolute: "About Dr. Prasanna Somvanshi | MCh Plastic Surgeon" },
   description:
     "Learn about Dr. Prasanna Somvanshi — MBBS, DNB (General Surgery), MCh (Plastic Surgery, JJ Hospital Mumbai), Cleft Fellowship (Smile Train). Practising at NH SRCC, SevenHills, Surya, HN Reliance & MRR Hospital.",
   alternates: { canonical: "https://drprasannasomvanshi.com/about" },
@@ -38,7 +38,7 @@ export default function AboutPage() {
             <div className="flex-shrink-0">
               <div className="relative h-[350px] w-[280px] rounded-3xl border-4 border-white shadow-xl overflow-hidden sm:h-[400px] sm:w-[320px]">
                 <Image
-                  src="/images/doctor.png"
+                  src="/images/doctor.jpg"
                   alt="Dr. Prasanna Somvanshi — Plastic & Reconstructive Surgeon"
                   fill
                   className="object-cover object-top"

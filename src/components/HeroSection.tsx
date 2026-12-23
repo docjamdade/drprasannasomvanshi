@@ -56,7 +56,7 @@ export default function HeroSection() {
           <div className="flex-shrink-0">
             <div className="relative h-[350px] w-[280px] rounded-3xl border-4 border-white shadow-xl overflow-hidden sm:h-[400px] sm:w-[320px]">
               <Image
-                src="/images/doctor.png"
+                src="/images/doctor.jpg"
                 alt="Dr. Prasanna Somvanshi — Plastic & Reconstructive Surgeon in Mumbai"
                 fill
                 className="object-cover object-top"
@@ -68,8 +68,6 @@ export default function HeroSection() {
         </div>
       </div>
 
-      <div className="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-primary/5 blur-3xl" />
-      <div className="absolute -bottom-24 -left-24 h-72 w-72 rounded-full bg-secondary/5 blur-3xl" />
     </section>
   );
 }

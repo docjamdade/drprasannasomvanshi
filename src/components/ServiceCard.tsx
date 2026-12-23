@@ -1,4 +1,6 @@
 import Image from "next/image";
+import Link from "next/link";
+import { serviceHref } from "@/lib/procedures";
 import type { Service } from "@/lib/services";
 import WhatsAppButton from "./WhatsAppButton";
 import { messages } from "@/lib/whatsapp";
@@ -32,13 +34,18 @@ export default function ServiceCard({ service, showDetail = false }: ServiceCard
             </h3>
           </div>
           <p className="text-sm leading-relaxed text-gray-600">{service.detail}</p>
-          <div className="mt-3">
+          <div className="mt-3 flex flex-wrap items-center gap-4">
             <WhatsAppButton
               message={messages.service(service.name)}
               label="Enquire Now"
               variant="primary"
               className="text-xs px-4 py-2.5"
             />
+            {serviceHref(service.slug).startsWith("/services/") && (
+              <Link href={serviceHref(service.slug)} className="text-sm font-semibold text-primary underline">
+                About {service.name}
+              </Link>
+            )}
           </div>
         </div>
       </div>

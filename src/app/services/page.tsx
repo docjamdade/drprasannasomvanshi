@@ -5,7 +5,7 @@ import ServiceCard from "@/components/ServiceCard";
 import { cosmeticServices, reconstructiveServices } from "@/lib/services";
 
 export const metadata: Metadata = {
-  title: "Services | Cosmetic & Reconstructive Surgery",
+  title: { absolute: "Plastic Surgery Services Mumbai | Dr. Somvanshi" },
   description:
     "Rhinoplasty, liposuction, breast surgery, tummy tuck, burn & scar treatment, cleft lip & palate repair, craniofacial surgery, hand surgery, onco reconstruction & more — by Dr. Prasanna Somvanshi in Mumbai.",
   alternates: { canonical: "https://drprasannasomvanshi.com/services" },

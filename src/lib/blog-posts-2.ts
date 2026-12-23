@@ -491,7 +491,7 @@ export const blogPosts2: BlogPost[] = [
     ],
     category: "general",
     content: `<h2>Non-Surgical Treatments vs Plastic Surgery: Making the Right Choice</h2>
-<p>The world of aesthetic medicine offers more options today than ever before. From injectable treatments and laser therapies to full surgical procedures, patients often find themselves uncertain about which approach is best for their concerns. Dr. Prasanna Somvanshi, a board-certified plastic surgeon in Mumbai, believes in providing honest, evidence-based guidance to help patients make informed decisions rather than pushing them toward unnecessary procedures.</p>
+<p>The world of aesthetic medicine offers more options today than ever before. From injectable treatments and laser therapies to full surgical procedures, patients often find themselves uncertain about which approach is best for their concerns. Dr. Prasanna Somvanshi, an MCh-qualified plastic surgeon in Mumbai, believes in providing honest, evidence-based guidance to help patients make informed decisions rather than pushing them toward unnecessary procedures.</p>
 
 <h2>Understanding Non-Surgical Treatments</h2>
 <h3>Botulinum Toxin (Botox)</h3>
