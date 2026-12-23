@@ -112,28 +112,3 @@ export default function UnavailabilityGate({ children, whatsappUrl }: Unavailabi
     </>
   );
 }
-
-/**
- * Thin banner for the top of pages. Only renders during the unavailability window.
- */
-export function UnavailabilityBanner() {
-  const [dismissed, setDismissed] = useState(false);
-
-  if (!isUnavailable() || dismissed) return null;
-
-  return (
-    <div className="relative bg-primary/10 px-4 py-2.5 text-center text-sm text-text">
-      <span className="font-medium">Note:</span> Dr. Prasanna Somvanshi is currently away on
-      a fellowship programme and unavailable for consultations (Jul–Sep 2026).
-      <button
-        onClick={() => setDismissed(true)}
-        className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
-        aria-label="Dismiss"
-      >
-        <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-          <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
-        </svg>
-      </button>
-    </div>
-  );
-}
